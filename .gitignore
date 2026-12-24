@@ -1,0 +1,23 @@
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэши Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Логи и локальные данные
+*.log
+data/
+*.sqlite3
+
+# Системные файлы
+.DS_Store
